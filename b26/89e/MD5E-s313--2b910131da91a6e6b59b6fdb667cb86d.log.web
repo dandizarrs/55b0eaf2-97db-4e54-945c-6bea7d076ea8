@@ -1,0 +1,4 @@
+1775678761s 1 https://dandiarchive.s3.amazonaws.com/zarr/55b0eaf2-97db-4e54-945c-6bea7d076ea8/processing/VISp_1/image_segmentation/roi_table/dendrite_probability/.zarray?versionId=ob5aro2wALuW4b.AOA7fZCIZRqBjg0T3
+1775678761s 1 https://api.dandiarchive.org/api/zarr/55b0eaf2-97db-4e54-945c-6bea7d076ea8/files?prefix=processing%2FVISp_1%2Fimage_segmentation%2Froi_table%2Fdendrite_probability%2F.zarray&download=true
+1775678761s 1 https://dandiarchive.s3.amazonaws.com/zarr/55b0eaf2-97db-4e54-945c-6bea7d076ea8/processing/VISp_1/image_segmentation/roi_table/soma_probability/.zarray?versionId=KnM3WLrW2CTsMbaLQefc3XF_vGPYsxam
+1775678761s 1 https://api.dandiarchive.org/api/zarr/55b0eaf2-97db-4e54-945c-6bea7d076ea8/files?prefix=processing%2FVISp_1%2Fimage_segmentation%2Froi_table%2Fsoma_probability%2F.zarray&download=true
